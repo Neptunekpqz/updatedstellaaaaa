@@ -1,0 +1,7 @@
+[build]
+  command = "vite build"
+  # Nitro's netlify preset emits the deployable bundle into .netlify/
+  # automatically; no publish dir override needed.
+
+[build.environment]
+  NITRO_PRESET = "netlify"
